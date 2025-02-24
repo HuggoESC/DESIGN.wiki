@@ -5,3 +5,10 @@
 5. Controls
 
 # Narrative structure
+
+The story of "Super Mario Bros." takes us to the peaceful Mushroom Kingdom, which has been thrown into chaos by the villainous King Bowser. Using dark magic, Bowser has turned the kingdom's inhabitants into blocks and objects while kidnapping Princess Peach, the only one capable of undoing his spell.
+
+The last hope of the Mushroom Kingdom resides in Mario, a courageous plumber who sets out on a perilous journey to rescue the princess and restore peace. To accomplish this, he must traverse eight worlds filled with treacherous landscapes, dangerous enemies, and formidable fortresses.
+
+Mario will have to face Bowser's army, which consists of Goombas, Koopa Troopas, Hammer Bros., and many other foes.
+
