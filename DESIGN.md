@@ -1,4 +1,4 @@
-1. [Narrative structure](# Narrative structure)
+1. [Narrative structure](#narrative-structure)
 2. [Analysis of the level]()
 3. [Gameplay]()
 4. [Mechanics]()
