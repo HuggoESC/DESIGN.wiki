@@ -1,5 +1,5 @@
 1. [Narrative structure](#narrative-structure)
-2. [Analysis of the level]()
+2. [Analysis of the level](#analysis-of-the-level)
 3. [Gameplay]()
 4. [Mechanics]()
 5. [Controls]()
@@ -13,3 +13,6 @@ The last hope of the Mushroom Kingdom resides in Mario, a courageous plumber who
 Mario will have to face Bowser's army, which consists of Goombas, Koopa Troopas, Hammer Bros., and many other foes.
 
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/SMB_W1-4_Fake_Bowser_Screenshot.png)
+
+# Analysis of the level
+
