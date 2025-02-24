@@ -1,3 +1,7 @@
-¡ Welcome to the DESIGN Page !
+1. Narrative structure
+2. Analysis of the level
+3. Gameplay
+4. Mechanics
+5. Controls
 
-# DESIGN
+# Narrative structure
