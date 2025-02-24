@@ -15,6 +15,8 @@ Mario will have to face Bowser's army, which consists of Goombas, Koopa Troopas,
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/World_1-1_Super_Mario_Bros.png)![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/SMB_W1-4_Fake_Bowser_Screenshot.png)
 
 # Analysis of the level
+Super Mario Bros. level 1-1 introduces basic mechanics such as jumping, ? blocks, enemies and power-ups. Its design guides the player intuitively, progressively increasing the difficulty with platforms and obstacles.
+
 ## Items
 |Image|Name|Count|Information|
 |-----|----|-----|-----------|
