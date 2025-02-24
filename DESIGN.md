@@ -12,7 +12,7 @@ The last hope of the Mushroom Kingdom resides in Mario, a courageous plumber who
 
 Mario will have to face Bowser's army, which consists of Goombas, Koopa Troopas, Hammer Bros., and many other foes.
 
-![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/SMB_W1-4_Fake_Bowser_Screenshot.png)
+![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/World_1-1_Super_Mario_Bros.png)![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/SMB_W1-4_Fake_Bowser_Screenshot.png)
 
 # Analysis of the level
 ## Items
