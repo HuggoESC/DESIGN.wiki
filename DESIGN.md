@@ -19,3 +19,6 @@ Mario will have to face Bowser's army, which consists of Goombas, Koopa Troopas,
 |Image|Name|Count|Information|
 |-----|----|-----|-----------|
 |![]()|Coin|39|Coins are collectibles in Super Mario Bros.; 100 coins grant an extra life. Found in '?' Blocks and floating mid-air|
+|![]()|Mushroom/Fire flower|3|Mushroom: Makes Mario grow into Super Mario, allowing him to break bricks and take an extra hit.‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎  Fire flower: Grants Mario the ability to throw fireballs, defeating enemies from a distance.|
+|![]()|1-up Mushroom|1|Adds a life|
+|![]()|Starman|1|Grants temporary invincibility, letting Mario defeat enemies on contact. It appears in specific ? Blocks across various levels|
