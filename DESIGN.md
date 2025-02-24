@@ -15,4 +15,7 @@ Mario will have to face Bowser's army, which consists of Goombas, Koopa Troopas,
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/SMB_W1-4_Fake_Bowser_Screenshot.png)
 
 # Analysis of the level
-
+## Items
+|Image|Name|Count|Information|
+|-----|----|-----|-----------|
+|![]()|Coin|39|Coins are collectibles in Super Mario Bros.; 100 coins grant an extra life. Found in '?' Blocks and floating mid-air|
