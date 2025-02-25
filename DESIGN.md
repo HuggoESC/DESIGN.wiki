@@ -30,3 +30,13 @@ Super Mario Bros. level 1-1 introduces basic mechanics such as jumping, ? blocks
 |-----|----|-----|
 |![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/20201216071154!SMB_Goomba_Sprite.gif)|Goomba|16|
 |![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/20170512221301!Green_Koopa_Troopa_SMB.gif)|Koopa Troopa (green)|1|
+
+#Gameplay
+
+The goal of the game is to traverse through eight worlds, each containing multiple levels, by surviving various obstacles, defeating enemies, and ultimately rescuing Princess Peach.
+
+The player controls Mario, a skilled plumber capable of running, jumping, and defeating enemies by stomping on them or using power-ups. Throughout the game, Mario can collect Super Mushrooms to grow larger, Fire Flowers to throw fireballs, and Starmen to gain temporary invincibility.
+
+Mario must navigate through different environments, including overworlds, underground tunnels, and castles, facing increasingly difficult challenges. He can also break bricks, collect coins for extra lives, and use warp pipes to access secret areas.
+
+#Mechanics
