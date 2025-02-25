@@ -1,8 +1,8 @@
 1. [Narrative structure](#narrative-structure)
 2. [Analysis of the level](#analysis-of-the-level)
-3. [Gameplay]()
-4. [Mechanics]()
-5. [Controls]()
+3. [Gameplay](#gameplay)
+4. [Mechanics](#mechanics)
+5. [Controls](#controls)
 
 # Narrative structure
 
@@ -39,4 +39,6 @@ The player controls Mario, a skilled plumber capable of running, jumping, and de
 
 Mario must navigate through different environments, including overworlds, underground tunnels, and castles, facing increasingly difficult challenges. He can also break bricks, collect coins for extra lives, and use warp pipes to access secret areas.
 
-#Mechanics
+# Mechanics
+
+# Controls
