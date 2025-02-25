@@ -41,4 +41,25 @@ Mario must navigate through different environments, including overworlds, underg
 
 # Mechanics
 
+##Difficulty
+Determining the difficulty of each level in *Super Mario Bros.* varies by player skill, but the game gradually increases in challenge. Early levels introduce basic mechanics, while later ones add tougher enemies, trickier platforming, and faster obstacles. Bowser’s castles feature unique challenges requiring timing and precision to progress.
+
+##Movement
+**Mario Movement:** He moves left and right using the directional pad, with the ability to run by holding the B button. Jumping is the primary mechanic, allowing Mario to navigate platforms, dodge obstacles, and defeat enemies by landing on them. Mario can also crouch when in Super form and use warp pipes to access hidden areas.
+
+**Enemies' Movement:** Enemies have different behaviors: Goombas walk in a straight line, Koopa Troopas retreat into their shells when stomped, Piranha Plants emerge from pipes, and Hammer Bros. throw projectiles in arcs. Each enemy type requires different strategies to defeat or avoid. Boss fights against Bowser increase in complexity as the game progresses.
+
+##Checkpoints
+Most levels do not have checkpoints, the only checkpoints are the flags at the end of the level. But castle levels often respawn Mario at the midway point if he loses a life.
+
+##Attacks
+Mario’s main attack is jumping on enemies to defeat them. Super Mario can break bricks and access power-ups. If Mario has a Fire Flower, he can shoot fireballs to defeat enemies from a distance. Starman grants temporary invincibility, allowing Mario to run through enemies unharmed and killing them.
+
+##Power-Ups
+Throughout the game, Mario can collect power-ups to aid his journey:
+- **Super Mushroom**: Makes Mario grow, allowing him to take an extra hit.
+- **Fire Flower**: Grants the ability to shoot fireballs.
+- **Starman**: Provides temporary invincibility.
+- **1-Up Mushroom**: Grants an extra life.
+
 # Controls
