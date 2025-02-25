@@ -63,3 +63,4 @@ Throughout the game, Mario can collect power-ups to aid his journey:
 - **1-Up Mushroom**: Grants an extra life.
 
 # Controls
+**SE PONDRA CUANDO SE HAGA**
