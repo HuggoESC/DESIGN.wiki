@@ -31,7 +31,7 @@ Super Mario Bros. level 1-1 introduces basic mechanics such as jumping, ? blocks
 |![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/20201216071154!SMB_Goomba_Sprite.gif)|Goomba|16|
 |![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/20170512221301!Green_Koopa_Troopa_SMB.gif)|Koopa Troopa (green)|1|
 
-#Gameplay
+# Gameplay
 
 The goal of the game is to traverse through eight worlds, each containing multiple levels, by surviving various obstacles, defeating enemies, and ultimately rescuing Princess Peach.
 
