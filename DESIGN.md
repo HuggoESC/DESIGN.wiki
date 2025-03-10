@@ -63,4 +63,12 @@ Throughout the game, Mario can collect power-ups to aid his journey:
 - **1-Up Mushroom**: Grants an extra life.
 
 # Controls
-**SE PONDRA CUANDO SE HAGA**
+- **A Button:** Jump in normal terrain, if you keep pressed the character will jump higher and swim in aquatic terrain.
+
+- **B Button:** Accelerate normally and throw fireballs with Mario or Fire Luigi.
+
+- **Select:** Select the number of 1 or 2 players in the main menu.
+
+- **Start:** Accept the number of players in the main screen and pause the game.
+
+- **Control Pad:** Walk with the left and right arrows and climb a floor with the up and down arrows. You can also crouch with the down arrow, if the character is small he will not be able to crouch.
