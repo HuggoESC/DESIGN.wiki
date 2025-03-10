@@ -71,4 +71,4 @@ Throughout the game, Mario can collect power-ups to aid his journey:
 
 - **Start:** Accept the number of players in the main screen and pause the game.
 
-- **Control Pad:** Walk with the left and right arrows and climb a floor with the up and down arrows. You can also crouch with the down arrow, if the character is small he will not be able to crouch.
+- **Control Pad:** Walk with the left and right arrows and climb plants with the up and down arrows. You can also crouch with the down arrow, if the character is small he will not be able to crouch.
